@@ -1,0 +1,388 @@
+.hover-gray:hover {
+  background-color: rgba(212, 211, 211, 0.139);
+  border-radius: 10px;
+}
+.pointer {
+  cursor: pointer;
+}
+.hover-link:hover {
+  color: rgb(127 34 254);
+}
+.bg-img1 {
+  background-image: url(../Images/new-york.jpeg);
+}
+.home-hov a:hover {
+  color: blueviolet !important;
+  border-bottom: 3px solid blueviolet;
+}
+.bg-img2 {
+  background-image: url(../Images/los-angeles.jpeg);
+}
+.bg-img3 {
+  background-image: url(../Images/miami.jpeg);
+}
+.hover-color {
+  background-color: rgba(161, 70, 240, 0.468);
+}
+.hover-color:hover {
+  background-color: rgba(135, 40, 252, 0.5);
+  border-radius: 10px;
+}
+.img {
+  background-position: center center;
+  background-size: cover;
+  width: 100%;
+  height: 80px;
+}
+.hovg a:hover {
+  color: green !important;
+}
+
+.text-violet {
+  color: rgb(127 34 254) !important;
+}
+.bg-violet-light {
+  background-color: rgb(237 233 254);
+}
+.sahm {
+  background-color: oklch(0.96 0.04 157.51) !important;
+  border-radius: 50%;
+  text-align: center !important;
+}
+i .sahm {
+  text-align: center !important;
+}
+.sec1 {
+  background-image: url(../Images/hero-bg-img.png);
+  width: 100%;
+  height: 120vh;
+  background-position: center;
+  background-size: cover;
+}
+.sec111 {
+  background-color: oklch(34.979% 0.14974 303.559 / 0.74);
+}
+.h2fo {
+  font-size: 60px;
+  font-weight: bold;
+}
+.psec {
+  font-size: 20px;
+}
+.bground {
+  background-color: blueviolet;
+  border: solid 1px blueviolet;
+}
+.bground:hover {
+  background-color: rgb(75, 14, 133);
+  border: 1px solid rgb(75, 14, 133);
+}
+.sizp {
+  font-size: 18px;
+  color: rgb(87, 87, 87);
+  margin-top: 10px;
+}
+.sizsp {
+  color: rgb(87, 87, 87);
+  margin-top: 10px;
+}
+.card-title {
+  font-weight: 700;
+  color: blueviolet;
+}
+.wim img {
+  width: 40px;
+  border-radius: 50%;
+}
+.wim span {
+  margin-top: 10px;
+}
+.wim a {
+  margin-left: 70px;
+}
+.sec2tex h2 {
+  font-size: 60px;
+  font-weight: 900;
+  margin-top: 20px;
+  color: blueviolet;
+}
+.sec2tex p {
+  margin-top: 20px;
+  color: gray;
+}
+.sec2tex h6 {
+  border: 1px solid rgb(196, 111, 177);
+  border-radius: 20px;
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+  margin: auto;
+  font-weight: bold;
+  color: blueviolet;
+  box-shadow: 2px 2px 2px rgb(139, 88, 187);
+}
+.bggg {
+  background-color: blueviolet;
+  color: white;
+  border-radius: 10px;
+  border: solid 1px blueviolet;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  display: flex;
+  font-size: 18px;
+  font-weight: bold;
+  align-items: center;
+  margin-bottom: 5px;
+}
+.wewe span {
+  margin-top: 5px;
+}
+.zooom img {
+  transition: transform 0.4s ease;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.zooom img:hover {
+  transform: scale(1.1);
+  filter: brightness(0.95);
+}
+.moora {
+  color: blueviolet;
+  background-color: rgba(137, 43, 226, 0.096);
+  border: 1px solid rgba(137, 43, 226, 0.062);
+}
+.sec2 {
+  background-color: oklch(0.98 0 0);
+  margin: 0;
+}
+.meada {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  border-bottom: 1px solid gray;
+  width: 80%;
+  margin: auto;
+}
+.mando {
+  position: relative;
+  bottom: 50px;
+  right: 50px;
+}
+.tex {
+  color: blueviolet;
+}
+.tex i {
+  padding: 0px !important;
+}
+.textvio {
+  color: blueviolet;
+  font-weight: bold;
+}
+.bodvio {
+  color: white;
+  background-color: blueviolet;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.homebu {
+  font-weight: bold;
+}
+.ulco i {
+  color: gray !important;
+}
+.ulco a {
+  color: gray !important;
+  font-weight: bold;
+}
+.ulco a:hover {
+  color: blueviolet !important;
+  background-color: oklch(0.97 0.02 293.93);
+  padding: 10px;
+}
+.sec4 {
+  background-color: rgb(53, 7, 97);
+  height: 100vh;
+}
+.slideone {
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.herowc4 {
+  padding: 30px;
+}
+
+.herowc4 h6 {
+  background-color: white;
+}
+.herowc4 h2 {
+  color: white;
+  font-size: 50px;
+}
+.herowc5 h2 {
+  font-size: 50px;
+}
+.droopo {
+  font-weight: bold;
+}
+.wido {
+  width: 55%;
+  margin: auto;
+}
+.sec5 {
+  height: 130vh;
+  background-color: oklch(0.98 0 0);
+}
+.onecartsec6 {
+  border: 2px solid rgba(128, 128, 128, 0.212);
+  border-radius: 15px;
+  padding: 10px;
+  width: 18%;
+  padding-left: 30px;
+}
+.onecartsec6 i {
+  color: white;
+  background-color: blueviolet;
+  border-radius: 10px;
+  font-size: 30px;
+  padding: 15px;
+  text-align: center;
+  width: 60px;
+}
+.onecartsec6 h6 {
+  font-weight: bold;
+  margin-top: 20px;
+}
+.onecartsec6 p {
+  font-size: 14px;
+}
+.onecartsec6 span {
+  font-size: 13px;
+  color: blueviolet;
+  font-weight: bold;
+}
+.onecartsec6:hover{
+    background-color: rgba(128, 128, 128, 0.158);
+}
+.carto2 i {
+  background-color: oklch(70.406% 0.15013 331.16);
+}
+
+.carto3 i {
+  background-color: oklch(59.743% 0.15865 15.129);
+}
+.carto3 span {
+  color: orangered;
+}
+
+.omda {
+  margin-left: px;
+  margin: auto;
+}
+.wweww {
+  width: 90%;
+}
+.finish {
+  width: 100%;
+  height: 200px;
+  background-color: oklch(0.38 0.18 302.14);
+}
+.finishi i {
+  color: white;
+}
+.finitex h4,
+.finitex p {
+  color: white;
+  margin-top: 15px;
+}
+.finitex h4 {
+  font-weight: bold;
+  margin-right: 300px;
+}
+.finitex p {
+  margin-top: 15px;
+  margin-right: 200px;
+}
+.mass i {
+  color: red;
+}
+.border-bottom {
+}
+.mass {
+  text-align: center;
+  margin-top: 20px;
+}
+.fifui {
+  position: absolute;
+  top: 20px;
+}
+.mass p {
+  color: white;
+}
+html,body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+@media (max-width: 1199px) {
+  .sec1 .card {
+    max-width: 700px !important;
+  }
+
+  .sec2 .d-flex {
+    flex-wrap: wrap;
+  }
+
+  .sec2 .card {
+    width: 45% !important;
+    margin-bottom: 30px;
+  }
+
+  .navbar-nav .dropdown-menu {
+    width: 90% !important;
+  }
+
+  .dropdown-menu .row {
+    flex-wrap: wrap;
+  }
+
+  .dropdown-menu .col-3 {
+    flex: 0 0 50%;
+    margin-bottom: 20px;
+  }
+
+  .hercart {
+    flex-wrap: wrap;
+  }
+
+  .onecartsec6 {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+
+  .carousel-item .card {
+    width: 90% !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .sec2 .card {
+    width: 100% !important;
+  }
+
+  .wweww .col-lg-4,
+  .wweww .col-lg-8 {
+    margin-bottom: 20px;
+  }
+}
